@@ -1,0 +1,1757 @@
+{
+  "annotations": [
+    {
+      "jd_id": "JD001",
+      "required_skills": [
+        "Python",
+        "Statistics",
+        "Microsoft Excel"
+      ],
+      "optional_skills": [
+        "Data Cleaning"
+      ],
+      "normalized_model_tags": [
+        "Statistics",
+        "Microsoft Excel",
+        "Teamwork",
+        "Python"
+      ],
+      "true_positives": [
+        "Statistics",
+        "Microsoft Excel",
+        "Python"
+      ],
+      "false_positives": [
+        "Teamwork"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Python, Statistics and Microsoft Excel.",
+        "Data Cleaning is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD002",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "JavaScript"
+      ],
+      "optional_skills": [
+        "HTML"
+      ],
+      "normalized_model_tags": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "true_positives": [
+        "TypeScript",
+        "JavaScript",
+        "CSS"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "React"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use React, TypeScript, CSS and JavaScript every day.",
+        "Nice to have: HTML."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD003",
+      "required_skills": [
+        "Docker",
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Git"
+      ],
+      "optional_skills": [
+        "Python"
+      ],
+      "normalized_model_tags": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Leadership",
+        "Docker"
+      ],
+      "true_positives": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js",
+        "Docker"
+      ],
+      "false_positives": [
+        "Leadership"
+      ],
+      "false_negatives": [
+        "Git"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",
+        "Bonus if you have used Python."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Node\" -> \"Node.js\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD004",
+      "required_skills": [
+        "Content Writing",
+        "Research",
+        "WordPress"
+      ],
+      "optional_skills": [
+        "SEO"
+      ],
+      "normalized_model_tags": [
+        "SEO",
+        "WordPress",
+        "Research",
+        "Content Writing",
+        "SAP"
+      ],
+      "true_positives": [
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "false_positives": [
+        "SAP"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "SEO"
+      ],
+      "evidence": [
+        "We need someone who knows Content Writing, Research and WordPress.",
+        "Bonus if you have used SEO."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD005",
+      "required_skills": [
+        "Canva",
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "optional_skills": [
+        "Social Media Marketing"
+      ],
+      "normalized_model_tags": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting",
+        "Machine Learning",
+        "Social Media Marketing"
+      ],
+      "true_positives": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva",
+        "Copywriting"
+      ],
+      "false_positives": [
+        "Machine Learning"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "Social Media Marketing"
+      ],
+      "evidence": [
+        "We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",
+        "Bonus if you have used Social Media Marketing."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD006",
+      "required_skills": [
+        "Wireframing",
+        "User Research",
+        "Figma",
+        "Design Systems"
+      ],
+      "optional_skills": [
+        "Prototyping"
+      ],
+      "normalized_model_tags": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "true_positives": [
+        "Design Systems",
+        "User Research",
+        "Wireframing",
+        "Figma"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Wireframing, User Research, Figma and Design Systems every day.",
+        "Nice to have: Prototyping."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD007",
+      "required_skills": [
+        "Financial Modelling",
+        "Microsoft Excel",
+        "Accounting",
+        "GST"
+      ],
+      "optional_skills": [
+        "Tally"
+      ],
+      "normalized_model_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST",
+        "Kubernetes"
+      ],
+      "true_positives": [
+        "Financial Modelling",
+        "Accounting",
+        "Microsoft Excel",
+        "GST"
+      ],
+      "false_positives": [
+        "Kubernetes"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",
+        "Bonus if you have used Tally."
+      ],
+      "normalization_notes": [
+        "Approved spelling normalization (Rule 4): \"Financial Modeling\" -> \"Financial Modelling\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD008",
+      "required_skills": [
+        "PyTorch",
+        "Python",
+        "SQL",
+        "Machine Learning",
+        "Statistics"
+      ],
+      "optional_skills": [
+        "Pandas"
+      ],
+      "normalized_model_tags": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "Time Management",
+        "PyTorch"
+      ],
+      "true_positives": [
+        "Python",
+        "Statistics",
+        "SQL",
+        "PyTorch"
+      ],
+      "false_positives": [
+        "Time Management"
+      ],
+      "false_negatives": [
+        "Machine Learning"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",
+        "Bonus if you have used Pandas."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD009",
+      "required_skills": [
+        "Customer Support",
+        "Microsoft Excel",
+        "Written English"
+      ],
+      "optional_skills": [
+        "Zendesk"
+      ],
+      "normalized_model_tags": [
+        "Zendesk",
+        "Customer Support",
+        "Written English"
+      ],
+      "true_positives": [
+        "Customer Support",
+        "Written English"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Microsoft Excel"
+      ],
+      "optional_matches": [
+        "Zendesk"
+      ],
+      "evidence": [
+        "We need someone who knows Customer Support, Microsoft Excel and Written English.",
+        "Bonus if you have used Zendesk."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD010",
+      "required_skills": [
+        "Recruiting",
+        "Interviewing",
+        "HR Operations"
+      ],
+      "optional_skills": [
+        "Microsoft Excel"
+      ],
+      "normalized_model_tags": [
+        "Recruiting"
+      ],
+      "true_positives": [
+        "Recruiting"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Interviewing",
+        "HR Operations"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Recruiting, Interviewing and HR Operations every day.",
+        "Microsoft Excel is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD011",
+      "required_skills": [
+        "Data Cleaning",
+        "SQL",
+        "Tableau",
+        "Microsoft Excel",
+        "Power BI"
+      ],
+      "optional_skills": [
+        "Python"
+      ],
+      "normalized_model_tags": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Leadership",
+        "Python",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "true_positives": [
+        "SQL",
+        "Power BI",
+        "Data Cleaning",
+        "Tableau",
+        "Microsoft Excel"
+      ],
+      "false_positives": [
+        "Leadership"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "Python"
+      ],
+      "evidence": [
+        "You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",
+        "Bonus if you have used Python."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD012",
+      "required_skills": [
+        "CSS",
+        "TypeScript",
+        "Git"
+      ],
+      "optional_skills": [
+        "HTML"
+      ],
+      "normalized_model_tags": [
+        "TypeScript",
+        "Kubernetes",
+        "CSS",
+        "Git"
+      ],
+      "true_positives": [
+        "TypeScript",
+        "CSS",
+        "Git"
+      ],
+      "false_positives": [
+        "Kubernetes"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "You will use CSS, TypeScript and Git every day.",
+        "Bonus if you have used HTML."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD013",
+      "required_skills": [
+        "Node.js",
+        "PostgreSQL",
+        "Python"
+      ],
+      "optional_skills": [
+        "Docker"
+      ],
+      "normalized_model_tags": [
+        "Problem Solving",
+        "Python",
+        "Node.js"
+      ],
+      "true_positives": [
+        "Python",
+        "Node.js"
+      ],
+      "false_positives": [
+        "Problem Solving"
+      ],
+      "false_negatives": [
+        "PostgreSQL"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Node.js, PostgreSQL and Python every day.",
+        "Nice to have: Docker."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Node\" -> \"Node.js\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD014",
+      "required_skills": [
+        "Research",
+        "SEO",
+        "Content Writing"
+      ],
+      "optional_skills": [
+        "WordPress"
+      ],
+      "normalized_model_tags": [
+        "Research",
+        "SEO"
+      ],
+      "true_positives": [
+        "Research",
+        "SEO"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Content Writing"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Research, SEO and Content Writing.",
+        "WordPress is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD015",
+      "required_skills": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics",
+        "Canva"
+      ],
+      "optional_skills": [
+        "Social Media Marketing"
+      ],
+      "normalized_model_tags": [
+        "Email Marketing",
+        "Copywriting",
+        "Leadership",
+        "Google Analytics"
+      ],
+      "true_positives": [
+        "Email Marketing",
+        "Copywriting",
+        "Google Analytics"
+      ],
+      "false_positives": [
+        "Leadership"
+      ],
+      "false_negatives": [
+        "Canva"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",
+        "Bonus if you have used Social Media Marketing."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD016",
+      "required_skills": [
+        "Prototyping",
+        "Figma",
+        "Design Systems"
+      ],
+      "optional_skills": [
+        "Wireframing"
+      ],
+      "normalized_model_tags": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "true_positives": [
+        "Prototyping",
+        "Design Systems"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Figma"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You must be comfortable with Prototyping, Figma and Design Systems.",
+        "Nice to have: Wireframing."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD017",
+      "required_skills": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "optional_skills": [
+        "GST"
+      ],
+      "normalized_model_tags": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "true_positives": [
+        "Tally",
+        "Accounting",
+        "Financial Modelling"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: Tally, Accounting and Financial Modelling.",
+        "Bonus if you have used GST."
+      ],
+      "normalization_notes": [
+        "Approved spelling normalization (Rule 4): \"Financial Modeling\" -> \"Financial Modelling\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD018",
+      "required_skills": [
+        "Machine Learning",
+        "Pandas",
+        "SQL",
+        "PyTorch"
+      ],
+      "optional_skills": [
+        "Statistics"
+      ],
+      "normalized_model_tags": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch",
+        "Blockchain"
+      ],
+      "true_positives": [
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "PyTorch"
+      ],
+      "false_positives": [
+        "Blockchain"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: Machine Learning, Pandas, SQL and PyTorch.",
+        "Bonus if you have used Statistics."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD019",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "optional_skills": [
+        "Zendesk"
+      ],
+      "normalized_model_tags": [
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "true_positives": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "false_positives": [
+        "Teamwork"
+      ],
+      "false_negatives": [
+        "Written English"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Microsoft Excel, Customer Support and Written English.",
+        "Bonus if you have used Zendesk."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD020",
+      "required_skills": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing"
+      ],
+      "optional_skills": [
+        "HR Operations"
+      ],
+      "normalized_model_tags": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "true_positives": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Recruiting, Microsoft Excel and Interviewing.",
+        "HR Operations is a plus, not a must."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Excel\" -> \"Microsoft Excel\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD021",
+      "required_skills": [
+        "SQL",
+        "Tableau",
+        "Data Cleaning",
+        "Statistics"
+      ],
+      "optional_skills": [
+        "Python"
+      ],
+      "normalized_model_tags": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "true_positives": [
+        "Tableau",
+        "Data Cleaning",
+        "SQL",
+        "Statistics"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: SQL, Tableau, Data Cleaning and Statistics.",
+        "Nice to have: Python."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD022",
+      "required_skills": [
+        "TypeScript",
+        "CSS",
+        "React",
+        "HTML",
+        "JavaScript"
+      ],
+      "optional_skills": [
+        "Git"
+      ],
+      "normalized_model_tags": [
+        "Git",
+        "React",
+        "CSS",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "true_positives": [
+        "React",
+        "CSS",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "HTML"
+      ],
+      "optional_matches": [
+        "Git"
+      ],
+      "evidence": [
+        "We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",
+        "Git is a plus, not a must."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"JS\" -> \"JavaScript\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD023",
+      "required_skills": [
+        "Python",
+        "Docker",
+        "Node.js",
+        "REST APIs"
+      ],
+      "optional_skills": [
+        "PostgreSQL"
+      ],
+      "normalized_model_tags": [
+        "Node.js",
+        "Docker",
+        "API",
+        "Python",
+        "PostgreSQL",
+        "Communication"
+      ],
+      "true_positives": [
+        "Node.js",
+        "Docker",
+        "Python"
+      ],
+      "false_positives": [
+        "API",
+        "Communication"
+      ],
+      "false_negatives": [
+        "REST APIs"
+      ],
+      "optional_matches": [
+        "PostgreSQL"
+      ],
+      "evidence": [
+        "We need someone who knows Python, Docker, Node.js and REST APIs.",
+        "Bonus if you have used PostgreSQL."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Node\" -> \"Node.js\".",
+        "Signed-off reviewer decision (Rule 4): \"API\" kept unnormalized rather than mapped to \"REST APIs\" (counted as False Positive; \"REST APIs\" counted as False Negative)."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD024",
+      "required_skills": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "optional_skills": [
+        "Research"
+      ],
+      "normalized_model_tags": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "true_positives": [
+        "WordPress",
+        "Copy Editing",
+        "SEO"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows WordPress, Copy Editing and SEO.",
+        "Research is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD025",
+      "required_skills": [
+        "Canva",
+        "Google Analytics",
+        "Email Marketing"
+      ],
+      "optional_skills": [
+        "Social Media Marketing"
+      ],
+      "normalized_model_tags": [
+        "Email Marketing",
+        "Leadership",
+        "Google Analytics",
+        "Kubernetes",
+        "Canva"
+      ],
+      "true_positives": [
+        "Email Marketing",
+        "Google Analytics",
+        "Canva"
+      ],
+      "false_positives": [
+        "Leadership",
+        "Kubernetes"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Canva, Google Analytics and Email Marketing.",
+        "Social Media Marketing is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD026",
+      "required_skills": [
+        "Wireframing",
+        "Design Systems",
+        "Figma"
+      ],
+      "optional_skills": [
+        "Prototyping"
+      ],
+      "normalized_model_tags": [
+        "Leadership",
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "true_positives": [
+        "Design Systems",
+        "Wireframing",
+        "Figma"
+      ],
+      "false_positives": [
+        "Leadership"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows Wireframing, Design Systems and Figma.",
+        "Prototyping is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD027",
+      "required_skills": [
+        "GST",
+        "Accounting",
+        "Tally",
+        "Financial Modelling"
+      ],
+      "optional_skills": [
+        "Microsoft Excel"
+      ],
+      "normalized_model_tags": [
+        "Problem Solving",
+        "Tally",
+        "Financial Modelling"
+      ],
+      "true_positives": [
+        "Tally",
+        "Financial Modelling"
+      ],
+      "false_positives": [
+        "Problem Solving"
+      ],
+      "false_negatives": [
+        "GST",
+        "Accounting"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use GST, Accounting, Tally and Financial Modelling every day.",
+        "Nice to have: Microsoft Excel."
+      ],
+      "normalization_notes": [
+        "Approved spelling normalization (Rule 4): \"Financial Modeling\" -> \"Financial Modelling\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD028",
+      "required_skills": [
+        "Machine Learning",
+        "Pandas",
+        "PyTorch"
+      ],
+      "optional_skills": [
+        "Python"
+      ],
+      "normalized_model_tags": [
+        "Pandas",
+        "Python",
+        "PyTorch"
+      ],
+      "true_positives": [
+        "Pandas",
+        "PyTorch"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Machine Learning"
+      ],
+      "optional_matches": [
+        "Python"
+      ],
+      "evidence": [
+        "You will use Machine Learning, Pandas and PyTorch every day.",
+        "Bonus if you have used Python."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD029",
+      "required_skills": [
+        "Microsoft Excel",
+        "Written English",
+        "Zendesk"
+      ],
+      "optional_skills": [
+        "Customer Support"
+      ],
+      "normalized_model_tags": [
+        "Microsoft Excel",
+        "Written English",
+        "Customer Support"
+      ],
+      "true_positives": [
+        "Microsoft Excel",
+        "Written English"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Zendesk"
+      ],
+      "optional_matches": [
+        "Customer Support"
+      ],
+      "evidence": [
+        "You must be comfortable with Microsoft Excel, Written English and Zendesk.",
+        "Nice to have: Customer Support."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD030",
+      "required_skills": [
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "optional_skills": [
+        "Interviewing"
+      ],
+      "normalized_model_tags": [
+        "Microsoft Excel",
+        "Recruiting",
+        "HR Operations",
+        "Blockchain",
+        "Leadership"
+      ],
+      "true_positives": [
+        "Microsoft Excel",
+        "Recruiting",
+        "HR Operations"
+      ],
+      "false_positives": [
+        "Blockchain",
+        "Leadership"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: Microsoft Excel, HR Operations and Recruiting.",
+        "Interviewing is a plus, not a must."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Excel\" -> \"Microsoft Excel\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD031",
+      "required_skills": [
+        "Data Cleaning",
+        "Microsoft Excel",
+        "Python",
+        "Statistics"
+      ],
+      "optional_skills": [
+        "SQL"
+      ],
+      "normalized_model_tags": [
+        "Data Cleaning",
+        "Python",
+        "Communication",
+        "Microsoft Excel",
+        "Statistics"
+      ],
+      "true_positives": [
+        "Data Cleaning",
+        "Python",
+        "Microsoft Excel",
+        "Statistics"
+      ],
+      "false_positives": [
+        "Communication"
+      ],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",
+        "SQL is a plus, not a must."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Excel\" -> \"Microsoft Excel\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD032",
+      "required_skills": [
+        "React",
+        "HTML",
+        "JavaScript",
+        "Git"
+      ],
+      "optional_skills": [
+        "CSS"
+      ],
+      "normalized_model_tags": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "true_positives": [
+        "HTML",
+        "Git",
+        "React",
+        "JavaScript"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "You will use React, HTML, JavaScript and Git every day.",
+        "Bonus if you have used CSS."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD033",
+      "required_skills": [
+        "Python",
+        "Node.js",
+        "PostgreSQL",
+        "Git"
+      ],
+      "optional_skills": [
+        "REST APIs"
+      ],
+      "normalized_model_tags": [
+        "Node.js",
+        "PostgreSQL",
+        "Python",
+        "Git"
+      ],
+      "true_positives": [
+        "Node.js",
+        "PostgreSQL",
+        "Python",
+        "Git"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: Python, Node.js, PostgreSQL and Git.",
+        "Nice to have: REST APIs."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Postgres\" -> \"PostgreSQL\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD034",
+      "required_skills": [
+        "WordPress",
+        "Research",
+        "Content Writing"
+      ],
+      "optional_skills": [
+        "SEO"
+      ],
+      "normalized_model_tags": [
+        "WordPress",
+        "Content Writing",
+        "Research",
+        "SEO"
+      ],
+      "true_positives": [
+        "WordPress",
+        "Content Writing",
+        "Research"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [
+        "SEO"
+      ],
+      "evidence": [
+        "You will use WordPress, Research and Content Writing every day.",
+        "Nice to have: SEO."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD035",
+      "required_skills": [
+        "Email Marketing",
+        "Google Analytics",
+        "Copywriting",
+        "Canva"
+      ],
+      "optional_skills": [
+        "Social Media Marketing"
+      ],
+      "normalized_model_tags": [
+        "Google Analytics",
+        "Canva",
+        "Blockchain",
+        "Email Marketing",
+        "Social Media Marketing",
+        "Copywriting"
+      ],
+      "true_positives": [
+        "Google Analytics",
+        "Canva",
+        "Email Marketing",
+        "Copywriting"
+      ],
+      "false_positives": [
+        "Blockchain"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "Social Media Marketing"
+      ],
+      "evidence": [
+        "You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",
+        "Nice to have: Social Media Marketing."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD036",
+      "required_skills": [
+        "User Research",
+        "Figma",
+        "Wireframing"
+      ],
+      "optional_skills": [
+        "Design Systems"
+      ],
+      "normalized_model_tags": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "true_positives": [
+        "Wireframing",
+        "Figma",
+        "User Research"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "Required: User Research, Figma and Wireframing.",
+        "Design Systems is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD037",
+      "required_skills": [
+        "Financial Modelling",
+        "Tally",
+        "Accounting"
+      ],
+      "optional_skills": [
+        "GST"
+      ],
+      "normalized_model_tags": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "true_positives": [
+        "Financial Modelling",
+        "Accounting",
+        "Tally"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Financial Modelling, Tally and Accounting every day.",
+        "Bonus if you have used GST."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD038",
+      "required_skills": [
+        "Pandas",
+        "SQL",
+        "Python",
+        "PyTorch",
+        "Statistics"
+      ],
+      "optional_skills": [
+        "Machine Learning"
+      ],
+      "normalized_model_tags": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "true_positives": [
+        "SQL",
+        "Python",
+        "Pandas",
+        "PyTorch",
+        "Statistics"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [
+        "Machine Learning"
+      ],
+      "evidence": [
+        "You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",
+        "Bonus if you have used Machine Learning."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD039",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "optional_skills": [
+        "Zendesk"
+      ],
+      "normalized_model_tags": [
+        "Zendesk",
+        "Written English",
+        "Microsoft Excel",
+        "Teamwork",
+        "Customer Support"
+      ],
+      "true_positives": [
+        "Written English",
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "false_positives": [
+        "Teamwork"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "Zendesk"
+      ],
+      "evidence": [
+        "You will use Microsoft Excel, Customer Support and Written English every day.",
+        "Zendesk is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD040",
+      "required_skills": [
+        "Recruiting",
+        "Interviewing",
+        "Microsoft Excel"
+      ],
+      "optional_skills": [
+        "HR Operations"
+      ],
+      "normalized_model_tags": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing",
+        "Leadership",
+        "SAP",
+        "HR Operations"
+      ],
+      "true_positives": [
+        "Recruiting",
+        "Microsoft Excel",
+        "Interviewing"
+      ],
+      "false_positives": [
+        "Leadership",
+        "SAP"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "HR Operations"
+      ],
+      "evidence": [
+        "Required: Recruiting, Interviewing and Microsoft Excel.",
+        "HR Operations is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD041",
+      "required_skills": [
+        "Power BI",
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "optional_skills": [
+        "SQL"
+      ],
+      "normalized_model_tags": [
+        "Machine Learning",
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "true_positives": [
+        "Data Cleaning",
+        "Microsoft Excel"
+      ],
+      "false_positives": [
+        "Machine Learning"
+      ],
+      "false_negatives": [
+        "Power BI"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",
+        "Bonus if you have used SQL."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD042",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "Git"
+      ],
+      "optional_skills": [
+        "CSS"
+      ],
+      "normalized_model_tags": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "true_positives": [
+        "JavaScript",
+        "Git",
+        "React"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [],
+      "evidence": [
+        "We need someone who knows JavaScript, React and Git.",
+        "CSS is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD043",
+      "required_skills": [
+        "REST APIs",
+        "PostgreSQL",
+        "Node.js"
+      ],
+      "optional_skills": [
+        "Git"
+      ],
+      "normalized_model_tags": [
+        "Node.js",
+        "Git"
+      ],
+      "true_positives": [
+        "Node.js"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "REST APIs",
+        "PostgreSQL"
+      ],
+      "optional_matches": [
+        "Git"
+      ],
+      "evidence": [
+        "Required: REST APIs, PostgreSQL and Node.js.",
+        "Nice to have: Git."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Node\" -> \"Node.js\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD044",
+      "required_skills": [
+        "SEO",
+        "Content Writing",
+        "Copy Editing"
+      ],
+      "optional_skills": [
+        "Research"
+      ],
+      "normalized_model_tags": [
+        "SAP",
+        "Research",
+        "Content Writing",
+        "SEO"
+      ],
+      "true_positives": [
+        "Content Writing",
+        "SEO"
+      ],
+      "false_positives": [
+        "SAP"
+      ],
+      "false_negatives": [
+        "Copy Editing"
+      ],
+      "optional_matches": [
+        "Research"
+      ],
+      "evidence": [
+        "Required: SEO, Content Writing and Copy Editing.",
+        "Bonus if you have used Research."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD045",
+      "required_skills": [
+        "Copywriting",
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "optional_skills": [
+        "Canva"
+      ],
+      "normalized_model_tags": [
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "true_positives": [
+        "Email Marketing",
+        "Social Media Marketing"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Copywriting"
+      ],
+      "optional_matches": [],
+      "evidence": [
+        "You will use Copywriting, Email Marketing and Social Media Marketing every day.",
+        "Nice to have: Canva."
+      ],
+      "normalization_notes": [
+        "Signed-off contextual alias (Rule 4): \"Social Media\" -> \"Social Media Marketing\" confirmed based on explicit marketing campaign context."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD046",
+      "required_skills": [
+        "User Research",
+        "Design Systems",
+        "Figma",
+        "Prototyping"
+      ],
+      "optional_skills": [
+        "Wireframing"
+      ],
+      "normalized_model_tags": [
+        "Wireframing",
+        "Prototyping",
+        "User Research",
+        "Problem Solving"
+      ],
+      "true_positives": [
+        "Prototyping",
+        "User Research"
+      ],
+      "false_positives": [
+        "Problem Solving"
+      ],
+      "false_negatives": [
+        "Design Systems",
+        "Figma"
+      ],
+      "optional_matches": [
+        "Wireframing"
+      ],
+      "evidence": [
+        "You will use User Research, Design Systems, Figma and Prototyping every day.",
+        "Nice to have: Wireframing."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD047",
+      "required_skills": [
+        "Tally",
+        "Financial Modelling",
+        "GST",
+        "Microsoft Excel"
+      ],
+      "optional_skills": [
+        "Accounting"
+      ],
+      "normalized_model_tags": [
+        "Accounting",
+        "Microsoft Excel",
+        "SAP",
+        "Tally",
+        "GST",
+        "Financial Modelling"
+      ],
+      "true_positives": [
+        "Microsoft Excel",
+        "Tally",
+        "GST",
+        "Financial Modelling"
+      ],
+      "false_positives": [
+        "SAP"
+      ],
+      "false_negatives": [],
+      "optional_matches": [
+        "Accounting"
+      ],
+      "evidence": [
+        "You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",
+        "Nice to have: Accounting."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Excel\" -> \"Microsoft Excel\".",
+        "Approved spelling normalization (Rule 4): \"Financial Modeling\" -> \"Financial Modelling\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD048",
+      "required_skills": [
+        "Pandas",
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Statistics"
+      ],
+      "optional_skills": [
+        "PyTorch"
+      ],
+      "normalized_model_tags": [
+        "PyTorch",
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ],
+      "true_positives": [
+        "SQL",
+        "Statistics",
+        "Python",
+        "Pandas",
+        "Machine Learning"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [
+        "PyTorch"
+      ],
+      "evidence": [
+        "You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",
+        "Bonus if you have used PyTorch."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"ML\" -> \"Machine Learning\"."
+      ],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD049",
+      "required_skills": [
+        "Microsoft Excel",
+        "Customer Support",
+        "Written English"
+      ],
+      "optional_skills": [
+        "Zendesk"
+      ],
+      "normalized_model_tags": [
+        "Written English",
+        "Zendesk"
+      ],
+      "true_positives": [
+        "Written English"
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        "Microsoft Excel",
+        "Customer Support"
+      ],
+      "optional_matches": [
+        "Zendesk"
+      ],
+      "evidence": [
+        "You will use Microsoft Excel, Customer Support and Written English every day.",
+        "Zendesk is a plus, not a must."
+      ],
+      "normalization_notes": [],
+      "human_review_required": false
+    },
+    {
+      "jd_id": "JD050",
+      "required_skills": [
+        "HR Operations",
+        "Microsoft Excel",
+        "Recruiting"
+      ],
+      "optional_skills": [
+        "Interviewing"
+      ],
+      "normalized_model_tags": [
+        "Interviewing",
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "true_positives": [
+        "Microsoft Excel",
+        "HR Operations",
+        "Recruiting"
+      ],
+      "false_positives": [],
+      "false_negatives": [],
+      "optional_matches": [
+        "Interviewing"
+      ],
+      "evidence": [
+        "Required: HR Operations, Microsoft Excel and Recruiting.",
+        "Nice to have: Interviewing."
+      ],
+      "normalization_notes": [
+        "Approved alias normalization (Rule 4): \"Excel\" -> \"Microsoft Excel\"."
+      ],
+      "human_review_required": false
+    }
+  ]
+}

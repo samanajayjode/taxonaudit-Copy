@@ -1,0 +1,261 @@
+{
+  "release_version": "TaxonAudit-v1.0.1",
+  "validation_status": "PASSED",
+  "total_records_processed": 50,
+  "taxonomy_validation": {
+    "approved_skill_count": 54,
+    "all_ground_truth_in_taxonomy": true,
+    "invalid_taxonomy_model_tags": [
+      {
+        "tag": "Leadership",
+        "count": 7,
+        "jdIds": [
+          "JD003",
+          "JD011",
+          "JD015",
+          "JD025",
+          "JD026",
+          "JD030",
+          "JD040"
+        ],
+        "classification": "generic_soft_skill"
+      },
+      {
+        "tag": "Teamwork",
+        "count": 3,
+        "jdIds": [
+          "JD001",
+          "JD019",
+          "JD039"
+        ],
+        "classification": "generic_soft_skill"
+      },
+      {
+        "tag": "Problem Solving",
+        "count": 3,
+        "jdIds": [
+          "JD013",
+          "JD027",
+          "JD046"
+        ],
+        "classification": "generic_soft_skill"
+      },
+      {
+        "tag": "Communication",
+        "count": 2,
+        "jdIds": [
+          "JD023",
+          "JD031"
+        ],
+        "classification": "generic_soft_skill"
+      },
+      {
+        "tag": "Time Management",
+        "count": 1,
+        "jdIds": [
+          "JD008"
+        ],
+        "classification": "generic_soft_skill"
+      },
+      {
+        "tag": "API",
+        "count": 1,
+        "jdIds": [
+          "JD023"
+        ],
+        "classification": "ambiguous_alias"
+      }
+    ],
+    "unsupported_in_taxonomy_hallucinations": [
+      {
+        "tag": "SAP",
+        "count": 4,
+        "jdIds": [
+          "JD004",
+          "JD040",
+          "JD044",
+          "JD047"
+        ],
+        "companies": [
+          "Orbit Logistics"
+        ]
+      },
+      {
+        "tag": "Kubernetes",
+        "count": 3,
+        "jdIds": [
+          "JD007",
+          "JD012",
+          "JD025"
+        ],
+        "companies": [
+          "Lumen Cloud Systems"
+        ]
+      },
+      {
+        "tag": "Blockchain",
+        "count": 3,
+        "jdIds": [
+          "JD018",
+          "JD030",
+          "JD035"
+        ],
+        "companies": [
+          "Kosha Fintech"
+        ]
+      },
+      {
+        "tag": "Machine Learning",
+        "count": 2,
+        "jdIds": [
+          "JD005",
+          "JD041"
+        ],
+        "companies": [
+          "Nimbus AI Labs"
+        ]
+      }
+    ]
+  },
+  "invariants": [
+    {
+      "id": "count_order",
+      "label": "All 50 records processed in original jd_id order",
+      "passed": true,
+      "detail": "50/50 records verified (JD001 through JD050)."
+    },
+    {
+      "id": "taxonomy_compliance",
+      "label": "Every required and optional skill belongs to skill-list.csv",
+      "passed": true,
+      "detail": "Checked against all 54 canonical taxonomy entries."
+    },
+    {
+      "id": "evidence_verbatim",
+      "label": "Every evidence quotation is an exact verbatim substring",
+      "passed": true,
+      "detail": "Zero paraphrased or invented evidence strings across 100 quotations."
+    },
+    {
+      "id": "mutual_exclusivity",
+      "label": "TP, FP, FN, and Optional Matches are mutually exclusive",
+      "passed": true,
+      "detail": "No predicted or ground-truth skill appears in more than one evaluation bucket."
+    },
+    {
+      "id": "no_double_counting",
+      "label": "No required skill is counted twice (TP + FN = Required)",
+      "passed": true,
+      "detail": "Exact partition verified for every job description."
+    },
+    {
+      "id": "optional_isolation",
+      "label": "Optional skills strictly excluded from primary TP, FP, and FN",
+      "passed": true,
+      "detail": "All optional matches isolated in optional_matches array."
+    }
+  ],
+  "all_invariants_passed": true,
+  "human_review_status": {
+    "pending_records": 0,
+    "signed_off_records": 2,
+    "reviewed_jd_ids": [
+      "JD023",
+      "JD045"
+    ],
+    "ambiguous_alias_decisions": [
+      {
+        "jd_id": "JD023",
+        "rawTag": "API",
+        "currentOutcome": "Kept as \"API\" (FP)",
+        "status": "resolved",
+        "rationale": "Signed-off reviewer decision (Rule 4): \"API\" kept unnormalized rather than mapped to \"REST APIs\" (counted as False Positive; \"REST APIs\" counted as False Negative)."
+      },
+      {
+        "jd_id": "JD045",
+        "rawTag": "Social Media",
+        "currentOutcome": "Mapped to \"Social Media Marketing\"",
+        "status": "resolved",
+        "rationale": "Signed-off contextual alias (Rule 4): \"Social Media\" -> \"Social Media Marketing\" confirmed based on explicit marketing campaign context."
+      }
+    ],
+    "approved_alias_applications": [
+      {
+        "rule": "Excel -> Microsoft Excel",
+        "count": 5,
+        "jdIds": [
+          "JD020",
+          "JD030",
+          "JD031",
+          "JD047",
+          "JD050"
+        ]
+      },
+      {
+        "rule": "Node -> Node.js",
+        "count": 4,
+        "jdIds": [
+          "JD003",
+          "JD013",
+          "JD023",
+          "JD043"
+        ]
+      },
+      {
+        "rule": "Financial Modeling -> Financial Modelling",
+        "count": 4,
+        "jdIds": [
+          "JD007",
+          "JD017",
+          "JD027",
+          "JD047"
+        ]
+      },
+      {
+        "rule": "JS -> JavaScript",
+        "count": 1,
+        "jdIds": [
+          "JD022"
+        ]
+      },
+      {
+        "rule": "Postgres -> PostgreSQL",
+        "count": 1,
+        "jdIds": [
+          "JD033"
+        ]
+      },
+      {
+        "rule": "ML -> Machine Learning",
+        "count": 1,
+        "jdIds": [
+          "JD048"
+        ]
+      }
+    ]
+  },
+  "dataset_sign_off": {
+    "signedOff": true,
+    "signedOffAt": "2026-12-06T09:37:34.000Z",
+    "reviewerStatement": "Verified all 50 records, 0 pending reviews, and 6/6 schema invariants prior to final release packaging."
+  },
+  "metrics_gate_unlocked": true,
+  "verified_counts": {
+    "true_positives": 151,
+    "false_positives": 29,
+    "false_negatives": 26,
+    "optional_matches": 20,
+    "required_ground_truth": 177,
+    "optional_ground_truth": 50,
+    "normalized_predictions": 200
+  },
+  "verified_metrics": {
+    "micro_precision": 83.8889,
+    "micro_recall": 85.3107,
+    "micro_f1": 84.5938,
+    "macro_precision": 86.2667,
+    "macro_recall": 84.6333,
+    "macro_f1": 83.3007,
+    "optional_capture_rate": 40
+  }
+}

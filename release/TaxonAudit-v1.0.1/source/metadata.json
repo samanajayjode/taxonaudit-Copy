@@ -1,0 +1,6 @@
+{
+  "name": "TaxonAudit — Skill Extraction Evaluation Workbench",
+  "description": "An editorial NLP data quality evaluation and human-review workbench for auditing 50 job descriptions against a 54-skill taxonomy, exporting schema-compliant JSON, and gating aggregate metrics behind reviewer sign-off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
